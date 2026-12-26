@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lewis Marine Systems Store</title>
+<meta name="description" content="Software products, open source, hardware kits, IP licensing and engineering services — sold worldwide.">
+<style>
+:root{
+  --bg:#0d1117; --panel:#161b22; --panel2:#1c2330; --line:#2d3646;
+  --text:#e6edf3; --dim:#8b98a9; --accent:#4cc2ff; --accent2:#3fb950;
+  --amber:#d29922; --price:#7ee787;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:3rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header{padding:2.5rem 0 1.5rem;border-bottom:1px solid var(--line)}
+h1{font-size:1.9rem;letter-spacing:-.02em}
+h1 span{color:var(--accent)}
+.tag{color:var(--dim);margin-top:.4rem;max-width:44rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin-top:1.2rem;font-size:.92rem}
+section{padding:2.2rem 0 0.5rem}
+h2{font-size:1.35rem;margin-bottom:.3rem}
+h2 small{color:var(--dim);font-weight:400;font-size:.85rem;margin-left:.5rem}
+.sub{color:var(--dim);font-size:.92rem;margin-bottom:1.2rem;max-width:46rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column}
+.card h3{font-size:1.05rem;margin-bottom:.25rem}
+.card p{color:var(--dim);font-size:.9rem;flex:1}
+.card .row{display:flex;justify-content:space-between;align-items:baseline;margin-top:12px;gap:8px}
+.price{color:var(--price);font-weight:700;white-space:nowrap}
+.btn{display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:7px;padding:5px 12px;font-size:.85rem;color:var(--text)}
+.btn:hover{border-color:var(--accent);text-decoration:none}
+.btn.hot{background:var(--accent);color:#04121d;border-color:var(--accent);font-weight:600}
+.pill{display:inline-block;font-size:.72rem;border:1px solid var(--line);border-radius:99px;padding:1px 9px;color:var(--dim);margin-bottom:8px}
+.pill.live{color:var(--accent2);border-color:var(--accent2)}
+.pill.soon{color:var(--amber);border-color:var(--amber)}
+.kit .price{font-size:.95rem}
+.ipnote{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:14px 18px;margin-top:14px;font-size:.92rem;color:var(--dim)}
+.ipnote b{color:var(--text)}
+form{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px;max-width:560px}
+label{display:block;font-size:.85rem;color:var(--dim);margin:12px 0 4px}
+input,textarea,select{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:7px;color:var(--text);padding:9px 12px;font:inherit}
+textarea{min-height:110px;resize:vertical}
+button{margin-top:16px;background:var(--accent);color:#04121d;border:none;border-radius:7px;padding:10px 22px;font:inherit;font-weight:700;cursor:pointer}
+footer{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.4rem;color:var(--dim);font-size:.85rem}
+@media(max-width:600px){h1{font-size:1.5rem}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Lewis Marine Systems <span>· global store</span></h1>
+  <p class="tag">Software products, open source, hardware kits, licensed IP and engineering services —
+  built by a working industrial electrician &amp; instrumentation tech. Everything ships worldwide except where noted.</p>
+  <nav>
+    <a href="#products">Products</a>
+    <a href="#oss">Open Source</a>
+    <a href="#kits">Hardware Kits</a>
+    <a href="#ip">IP &amp; Licensing</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="products">
+  <h2>Products <small>SaaS · licences · packs</small></h2>
+  <p class="sub">Business software built and running in production today. Subscriptions are billed monthly;
+  licences and packs are one-off. Every product has a live demo or a working instance we can walk you through on a call.</p>
+  <div class="grid">
+
+    <div class="card">
+      <h3>PestBooks</h3>
+      <p>Accounting + scheduling + stock + AI phone-booking for pest-control and field-service businesses. Running live with a real user since Oct 2026.</p>
+      <div class="row"><span class="price">from $45/mo</span><a class="btn hot" href="mailto:blew5883@gmail.com?subject=PestBooks%20demo">Demo — contact</a></div>
+    </div>
+
+    <div class="card">
+      <h3>Trades Business Suite (Mango engine)</h3>
+      <p>Complete operating pack for electrical, solar and air-con businesses: contracts, tenders, quotes, forecasts, compliance docs. Customised instance per client — 3 client forks already delivered.</p>
+      <div class="row"><span class="price">$1,000–2,000 setup + $35/mo</span><a class="btn" href="mailto:blew5883@gmail.com?subject=Trades%20Suite">Contact</a></div>
+    </div>
+
+    <div class="card">
+      <h3>Pub &amp; Club Digital Pack</h3>
+      <p>Venue website + members/raffles app + chef CMS + events pitch, re-skinned per venue. Legally reviewed for AU liquor advertising rules.</p>
+      <div class="row"><span class="price">$85/mo per venue</span><a class="btn" href="mailto:blew5883@gmail.com?subject=Pub%20Pack">Contact</a></div>
+    </div>
+
+    <div class="card">
+      <h3>CertDesk — compliance tracker</h3>
+      <p>AU product-certification / IP / install-compliance tracker: 11 framework rules, deterministic applicability engine, statutory deadline alerts. Rules are plain YAML.</p>
+      <div class="row"><span class="price">$350 licence + $20/mo</span><a class="btn hot" href="https://github.com/badboy99090/certdesk">GitHub</a></div>
+    </div>
+
+    <div class="card">
+      <h3>OppRadar</h3>
+      <p>Daily scan of government tenders and grant programs (AusTender, business.gov.au, QRIDA, QLD grants + more) matched to your keywords.</p>
+      <div class="row"><span class="price">$19–29/mo</span><a class="btn" href="mailto:blew5883@gmail.com?subject=OppRadar">Contact</a></div>
+    </div>
+
+    <div class="card">
+      <h3>PainRadar</h3>
+      <p>Mines Reddit / Hacker News / Stack Exchange for product complaints, clusters them, proposes solutions. 989+ validated complaints in the database. Reports or subscription.</p>
+      <div class="row"><span class="price">$19–59/mo · $69/report</span><a class="btn" href="mailto:blew5883@gmail.com?subject=PainRadar%20report">Sample report</a></div>
+    </div>
+
+    <div class="card">
+      <h3>trueth — claim verifier</h3>
+      <p>Weighted, cited truth-verification of written claims: TRUE/FALSE/probability verdicts with a logged audit trail. For dispute prep, PR and journalism.</p>
+      <div class="row"><span class="price">$15/mo · API from $69/mo</span><a class="btn" href="mailto:blew5883@gmail.com?subject=trueth">Contact</a></div>
+    </div>
+
+    <div class="card">
+      <h3>Site Rights</h3>
+      <p>Pocket WHS + Fair Work adviser for construction workers — quote cards citing verified award clauses. Freemium.</p>
+      <div class="row"><span class="price">$7/mo</span><a class="btn" href="mailto:blew5883@gmail.com?subject=Site%20Rights">Contact</a></div>
+    </div>
+
+    <div class="card">
+      <h3>JobHub</h3>
+      <p>Job board + calendar with lockable FIFO work/personal/job timetables. Built from a real FIFO electrician's workflow.</p>
+      <div class="row"><span class="price">$5/mo</span><a class="btn" href="mailto:blew5883@gmail.com?subject=JobHub">Contact</a></div>
+    </div>
+
+    <div class="card">
+      <h3>Workshop Inventory</h3>
+      <p>Component / board / instrument catalogue with per-item docs for makerspaces, schools and small workshops.</p>
+      <div class="row"><span class="price">$150 one-off or $15/mo</span><a class="btn" href="mailto:blew5883@gmail.com?subject=Workshop%20Inventory">Contact</a></div>
+    </div>
+
+    <div class="card">
+      <h3>FanBouy — community platform</h3>
+      <p>Self-hosted social platform PWA with live video, tiered logins. White-label per community.</p>
+      <div class="row"><span class="price">$50–150/mo per community</span><a class="btn" href="mailto:blew5883@gmail.com?subject=FanBouy">Contact</a></div>
+    </div>
+
+    <div class="card">
+      <h3>AI Employees workforce</h3>
+      <p>A 280-agent AI workforce across 28 departments on your own hardware. Setup + retainer.</p>
+      <div class="row"><span class="price">$99–350 setup + $35/mo</span><a class="btn hot" href="https://github.com/badboy99090/ai-employees">GitHub</a></div>
+    </div>
+
+  </div>
+</section>
+
+<section id="oss">
+  <h2>Open Source <small>MIT-licensed</small></h2>
+  <p class="sub">Free, MIT, no strings. Sponsor links in each repo.</p>
+  <div class="grid">
+
+    <div class="card">
+      <span class="pill live">LIVE</span>
+      <h3>certdesk</h3>
+      <p>The only open-source Australian regulatory rules-engine for electronics importers — RCM/ACMA/EESS obligations as editable YAML.</p>
+      <div class="row"><span class="price">free</span><a class="btn" href="https://github.com/badboy99090/certdesk">github.com/badboy99090/certdesk</a></div>
+    </div>
+
+    <div class="card">
+      <span class="pill live">LIVE</span>
+      <h3>kat</h3>
+      <p>Wake a 35B coder on a cloud GPU with one command — idle sleep, self-expiring leases, daily GPU-minute cap. No orphaned bills.</p>
+      <div class="row"><span class="price">free</span><a class="btn" href="https://github.com/badboy99090/kat">github.com/badboy99090/kat</a></div>
+    </div>
+
+    <div class="card">
+      <span class="pill soon">PUBLISHING NOW</span>
+      <h3>golddeck</h3>
+      <p>Python DJ program with its own DSP engine — decks, AutoDJ, looper, keylock, MIDI mapping, plus matching DIY hardware.</p>
+      <div class="row"><span class="price">free</span><a class="btn" href="mailto:blew5883@gmail.com?subject=golddeck%20notify">Notify me on release</a></div>
+    </div>
+
+    <div class="card">
+      <span class="pill soon">PUBLISHING NOW</span>
+      <h3>pain-radar</h3>
+      <p>Complaint mining with config-driven collectors — no paid APIs, no PII. Exactly what indie hackers want.</p>
+      <div class="row"><span class="price">free</span><a class="btn" href="mailto:blew5883@gmail.com?subject=pain-radar%20notify">Notify me on release</a></div>
+    </div>
+
+    <div class="card">
+      <span class="pill soon">PUBLISHING NOW</span>
+      <h3>omarchy-powerpack</h3>
+      <p>Three tools Omarchy doesn't ship: a work-mode system (battery/RAM saver), a hardware macro pad bridge, and a config-refresh guard.</p>
+      <div class="row"><span class="price">free</span><a class="btn" href="mailto:blew5883@gmail.com?subject=omarchy-powerpack%20notify">Notify me on release</a></div>
+    </div>
+
+    <div class="card">
+      <span class="pill soon">PUBLISHING NOW</span>
+      <h3>myharness</h3>
+      <p>Single-file agent harness: local + cloud brains through one CLI, with routing, escalation and quota guards.</p>
+      <div class="row"><span class="price">free</span><a class="btn" href="mailto:blew5883@gmail.com?subject=myharness%20notify">Notify me on release</a></div>
+    </div>
+
+  </div>
+</section>
+
+<section id="kits">
+  <h2>Hardware Kits <small>worldwide shipping</small></h2>
+  <p class="sub">Kits are in final prep for our Tindie store. Register interest now and you'll get first-batch
+  priority plus launch pricing — no payment taken, we just email you when the listing goes live.</p>
+  <div class="grid">
+
+    <div class="card kit">
+      <h3>golddeck pad-box kit</h3>
+      <p>RPi Pico + 16 tactile MIDI pads (optional RGB lighting) in a printed box. CircuitPython firmware — works as a standard USB MIDI device with golddeck or any DAW. Pads-only or with LEDs, or assembled &amp; tested.</p>
+      <div class="row"><span class="price">$39 pads · $59 LEDs · $99 assembled</span><a class="btn hot" href="mailto:blew5883@gmail.com?subject=Tindie%20interest%3A%20pad-box%20kit">Register interest</a></div>
+    </div>
+
+    <div class="card kit">
+      <h3>TUSS4470 ultrasonic gesture pad</h3>
+      <p>2-wire ultrasonic transducer front-end on a proper PCB — wave your hand, it sends MIDI control changes. Novel gesture control for DJ and maker rigs.</p>
+      <div class="row"><span class="price">$49 kit · $79 assembled</span><a class="btn hot" href="mailto:blew5883@gmail.com?subject=Tindie%20interest%3A%20gesture%20pad">Register interest</a></div>
+    </div>
+
+    <div class="card kit">
+      <h3>Omarchy buttons pad</h3>
+      <p>Arduino Micro 12-button desktop launcher — 12 physical keys firing F13–F24, bound to anything: apps, web dashboards, desktop actions. Flash-and-go firmware + config snippet.</p>
+      <div class="row"><span class="price">$35 assembled</span><a class="btn hot" href="mailto:blew5883@gmail.com?subject=Tindie%20interest%3A%20buttons%20pad">Register interest</a></div>
+    </div>
+
+  </div>
+</section>
+
+<section id="ip">
+  <h2>IP &amp; Licensing</h2>
+  <p class="sub">Filed and design-stage intellectual property available for licence or assignment. Serious enquiries only.</p>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Sonar seabed-mapping family — patent pending</h3>
+      <p>Filed provisional (IP Australia application 2026908685, priority date Oct 2026): multi-format sonar ingest → tide/season-indexed 3D seabed database, from existing consumer sonar gear. Marine electronics licence or full assignment.</p>
+      <div class="row"><span class="price">licence / assignment — enquire</span><a class="btn hot" href="mailto:blew5883@gmail.com?subject=Sonar%20patent%20licence">Enquire</a></div>
+    </div>
+
+    <div class="card">
+      <h3>Lure design library — 30 parametric designs</h3>
+      <p>30 parametric OpenSCAD fishing lure designs with ready-to-print STLs. Per-design or full-pack licence for 3D-print marketplace sellers and lure makers.</p>
+      <div class="row"><span class="price">$8–12/design · pack deals</span><a class="btn hot" href="mailto:blew5883@gmail.com?subject=Lure%20STL%20licence">Enquire</a></div>
+    </div>
+
+    <div class="card">
+      <h3>AI drone design pack</h3>
+      <p>42-page engineering master pack: PCB designs, 8 schematic sheets, parametric CadQuery generators, STLs, manufacturer RFQ and pricing. "Design your own claw drone."</p>
+      <div class="row"><span class="price">$30–150 one-off</span><a class="btn hot" href="mailto:blew5883@gmail.com?subject=Drone%20design%20pack">Enquire</a></div>
+    </div>
+
+    <div class="card">
+      <h3>PCB &amp; schematic design files</h3>
+      <p>Production-tested design packages: MIDI pad controller, TUSS4470 ultrasonic front-end, boat-controller PCB (CM5 + STM32G474 + 6-channel ultrasonic). Gerbers, schematics, BOMs.</p>
+      <div class="row"><span class="price">$10–50 per design pack</span><a class="btn hot" href="mailto:blew5883@gmail.com?subject=PCB%20design%20files">Enquire</a></div>
+    </div>
+
+  </div>
+  <div class="ipnote"><b>Note:</b> further unfiled specifications (safety and marine-retrieval designs) are available
+  to licensees as part of a broader IP package — enquire for the full portfolio.</div>
+</section>
+
+<section id="services">
+  <h2>Services <small>remote, worldwide</small></h2>
+  <p class="sub">Done by the person who built everything on this page — a licensed industrial electrician /
+  instrumentation technician who codes. Fix-price quotes after one call.</p>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Custom PCB &amp; embedded design</h3>
+      <p>Schematic → PCB → firmware → tested prototype. Sensors, MIDI/HID devices, ultrasonics, motor control. STM32 / RP2040 / ESP32.</p>
+      <div class="row"><span class="price">from $300 per project</span><a class="btn" href="mailto:blew5883@gmail.com?subject=PCB%2Fembedded%20gig">Contact</a></div>
+    </div>
+
+    <div class="card">
+      <h3>Business software, fixed price</h3>
+      <p>A working single-file web app (booking, quoting, compliance tracking, inventory) deployed to your own hardware or ours — the same stack running the products above.</p>
+      <div class="row"><span class="price">from $500 per app</span><a class="btn" href="mailto:blew5883@gmail.com?subject=Software%20gig">Contact</a></div>
+    </div>
+
+    <div class="card">
+      <h3>AI agent deployment</h3>
+      <p>We stand up a private AI agent workforce on your own machines — local-first, no data leaves your network. Includes roles QA and guardrails.</p>
+      <div class="row"><span class="price">$99–500 setup + support</span><a class="btn" href="mailto:blew5883@gmail.com?subject=AI%20deployment">Contact</a></div>
+    </div>
+
+    <div class="card">
+      <h3>Plant maintenance &amp; compliance stack</h3>
+      <p>Asset register ↔ photos ↔ labels ↔ drawings for industrial sites: label printing, SCADA tag ingest, maintenance plans, risk assessments, JSAs. Per-site engagement.</p>
+      <div class="row"><span class="price">from $3,500 per site</span><a class="btn" href="mailto:blew5883@gmail.com?subject=Plant%20stack">Contact</a></div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="sub">One mailbox, answered by a human. Tell us what you want and we'll reply within 48 hours.</p>
+  <form id="cform">
+    <label for="topic">Topic</label>
+    <select id="topic">
+      <option>Product demo / subscription</option>
+      <option>Hardware kit interest</option>
+      <option>IP licensing</option>
+      <option>Services quote</option>
+      <option>Other</option>
+    </select>
+    <label for="msg">Message</label>
+    <textarea id="msg" placeholder="What do you need? Include your country for shipping quotes."></textarea>
+    <label for="from">Your email</label>
+    <input id="from" type="email" placeholder="you@example.com" required>
+    <button type="submit">Send via your mail app</button>
+    <p style="color:var(--dim);font-size:.8rem;margin-top:10px">This opens your own email client — nothing is stored on this site.
+    Or write directly to <a href="mailto:blew5883@gmail.com">blew5883@gmail.com</a>.</p>
+  </form>
+</section>
+
+<footer>
+  Lewis Marine Systems — engineering &amp; software studio, Queensland, Australia.
+  Prices in USD. Hardware kits ship worldwide from Australia. © 2026.
+</footer>
+
+</div>
+<script>
+document.getElementById('cform').addEventListener('submit',function(e){
+  e.preventDefault();
+  var t=document.getElementById('topic').value,
+      m=document.getElementById('msg').value,
+      f=document.getElementById('from').value;
+  var body='Topic: '+t+'\n\n'+m+'\n\nFrom: '+f;
+  location.href='mailto:blew5883@gmail.com?subject='+encodeURIComponent('[store] '+t)+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
